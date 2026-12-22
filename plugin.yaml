@@ -1,0 +1,11 @@
+name: mermaid
+version: 1.0.0
+description: Mermaid diagrams in ```mermaid fences (mermaid 11.17.2, works offline and in PDFs)
+fences:
+  mermaid:
+    options: [title]
+    css: |
+      .mermaid{margin:1.5em 0;text-align:center;break-inside:avoid}.mermaid pre{background:none;color:inherit;padding:0;margin:0}
+      .mermaid svg{max-width:100%;height:auto}.mermaid .orna-title{font-weight:700;margin-bottom:.5em}
+      .orna-slide .mermaid svg{max-height:34cqw;width:auto;max-width:100%;display:block;margin:0 auto}
+    js: [mermaid.min.js, init.js]
